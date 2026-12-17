@@ -40,3 +40,4 @@ echo "Installerar ${#PAKET[@]} paket..."
 sudo apt-get install -y "${PAKET[@]}"
 
 echo "Klart!"
+# 🄯 (GPLv3)olivesten "niclas.olivesten@gmail.com" https://github.com/olivesten
