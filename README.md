@@ -29,6 +29,3 @@ Comments are in swedish, but work for all languages, most debian users know what
 :--==++=--:::-%#######***+%#:::-+*=.    
       .:=+**#*-.          =%%##*-       
 
-Adapted to 40-column ASCII by ASCII Art Generator.
-Source and permission:
-https://ascii-images.com/images/licensed/tux.txt
